@@ -1,48 +1,41 @@
- # 🎵 BTS Song Recommendation Chatbot
+ # 💜 BTS VibeBot — Your Personal Song Companion 🎶
 
-> *Find your next favorite BTS track — powered by AI, built with love for ARMY.* 💜
+> *When words fail, BTS lyrics speak. Let AI find the song that matches your heart.*
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)](https://github.com/unboxing745-ctrl/CHATBOT-MODEL)
-[![ARMY Approved](https://img.shields.io/badge/ARMY-approved-purple?style=for-the-badge)]()
-[![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
-[![Made with 💜](https://img.shields.io/badge/made%20with-%F0%9F%92%9C-lightpurple?style=for-the-badge)]()
+[![Build Status](https://img.shields.io/badge/build-success-purple?style=for-the-badge)]()
+[![Powered by AI](https://img.shields.io/badge/powered%20by-AI%20%26%20Love-blueviolet?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge)]()
+[![ARMY Forever](https://img.shields.io/badge/ARMY-forever%20💜-purple?style=for-the-badge)]()
 
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/l0MYRzcWP3S9ZQv7W/giphy.gif" alt="BTS animation" width="720"/>
+  <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" alt="BTS animated banner" width="720"/>
 </p>
 
 ---
 
-## 💫 About the Project
+## 🎤 About BTS VibeBot
 
-**BTS Song Recommendation Chatbot** is an intelligent, interactive chatbot designed for BTS fans who can’t decide which track to listen to next. Whether you’re feeling nostalgic, energetic, or emotional — the bot recommends the perfect BTS song to match your *vibe*.
+**BTS VibeBot** is an AI-powered chatbot that helps BTS fans discover songs based on emotions, memories, or simple vibes. Whether you're feeling joyful, broken, or inspired — the bot finds the BTS song that speaks to your soul. 💜
 
-Built with AI and a touch of creativity, this chatbot connects fans to the spirit of BTS through emotion-based music discovery. 💜
-
----
-
-## 🎧 Features
-
-* 💬 **Chat-based recommendations** — talk to the bot naturally to get song suggestions.
-* 🎶 **Mood detection** — type how you feel, and the bot matches your emotion to a BTS song.
-* 🕺 **Interactive UI** — animated and minimal interface inspired by BTS aesthetics.
-* 💜 **BTS Database** — includes song metadata, albums, eras, and mood tags.
-* 🌐 **Deploy anywhere** — works on web, desktop, or mobile.
+It’s not just a recommender — it’s an *emotional companion* for every mood, every day, every era of BTS.
 
 ---
 
-## 🚀 Quick Start
+## ✨ Features
+
+* 🎧 **Emotion-to-song engine** — detects your vibe and suggests the perfect BTS song.
+* 💬 **Interactive chat** — talk naturally, get poetic replies with lyrics and track info.
+* 🌈 **Dynamic themes** — purple gradients, smooth animations, and BTS-style UI.
+* 🧠 **Built-in memory** — remembers your recent moods and recommendations.
+* 🎵 **Includes all eras** — from *2 Cool 4 Skool* to *Proof*.
+
+---
+
+## 🚀 Quick Setup
 
 ```bash
-# clone the repo
-git clone https://github.com/unboxing745-ctrl/CHATBOT-MODEL.git
-cd CHATBOT-MODEL
-
-# install dependencies (Python example)
-pip install -r requirements.txt
-
-# run chatbot
-pyth
+# clone repository
+git clone https://github.com/unbox
 ```
