@@ -1,8 +1,13 @@
  <!-- 💬 Animated & Futuristic README for CHATBOT-MODEL -->
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=35&duration=3500&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=🤖+CHATBOT-MODEL;Your+AI+Chat+Companion;Where+Technology+Meets+Emotion" alt="Typing SVG" />
-</h1>
+
+<h1 align="center">💜 BTS VibeBot — AI Song Recommendation Chatbot 🎶</h1>
+
+<p align="center">
+  <i>“When words fail, BTS lyrics speak.” — Find your vibe, feel the music.</i>
+</p>
+ <h1 align="center"> 🤖 <span style="color:#00FFFF;">CHATBOT-MODEL</span> </h1>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-blue?style=for-the-badge&logo=python" />
